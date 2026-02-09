@@ -5,10 +5,10 @@ Retail sales prediction project for Internage Data Science Internship
 Retail Industry
 
 ## Use Case
-Sales Prediction
+Sales Forecasting using historical retail sales data.
 
-## Project Objective
-To build a data-driven solution for predicting retail sales using historical transaction data.
+## Objective
+To analyze retail sales data, perform exploratory data analysis (EDA), and build a machine learning model to predict future sales.
 
-## Project Status
-Project initialized.
+## Status
+Project Initialized
